@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0875-koko-eating-bananas) |
+| [0989-add-to-array-form-of-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0989-add-to-array-form-of-integer) |
 | [1267-count-servers-that-communicate](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1267-count-servers-that-communicate) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0507-perfect-number) |
+| [0989-add-to-array-form-of-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0989-add-to-array-form-of-integer) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1523-count-odd-numbers-in-an-interval-range) |

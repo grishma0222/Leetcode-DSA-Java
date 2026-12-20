@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0349-intersection-of-two-arrays) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0073-set-matrix-zeroes) |
 | [0202-happy-number](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0350-intersection-of-two-arrays-ii) |

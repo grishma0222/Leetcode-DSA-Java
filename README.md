@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2469-convert-the-temperature) |
+| [2485-find-the-pivot-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2485-find-the-pivot-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1732-find-the-highest-altitude) |
+| [2485-find-the-pivot-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2485-find-the-pivot-integer) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Divide and Conquer

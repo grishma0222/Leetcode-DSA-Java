@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3663-find-the-least-frequent-digit](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3663-find-the-least-frequent-digit) |
+| [3945-digit-frequency-score](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3945-digit-frequency-score) |
 ## Newton's Method
 |  |
 | ------- |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3663-find-the-least-frequent-digit](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3663-find-the-least-frequent-digit) |
 | [3731-find-missing-elements](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3731-find-missing-elements) |
+| [3945-digit-frequency-score](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |

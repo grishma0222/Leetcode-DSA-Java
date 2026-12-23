@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3028-ant-on-the-boundary](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3028-ant-on-the-boundary) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3663-find-the-least-frequent-digit](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3663-find-the-least-frequent-digit) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1732-find-the-highest-altitude) |
 | [2485-find-the-pivot-integer](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/2485-find-the-pivot-integer) |
+| [3028-ant-on-the-boundary](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3028-ant-on-the-boundary) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3903-smallest-stable-index-i](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3903-smallest-stable-index-i) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1929-concatenation-of-array) |
+| [3028-ant-on-the-boundary](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3028-ant-on-the-boundary) |
 | [3498-reverse-degree-of-a-string](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/3498-reverse-degree-of-a-string) |
 ## Backtracking
 |  |

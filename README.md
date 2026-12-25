@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1539-kth-missing-positive-number) |
 | [1550-three-consecutive-odds](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1572-matrix-diagonal-sum) |
+| [1720-decode-xored-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1720-decode-xored-array) |
 | [1732-find-the-highest-altitude](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1929-concatenation-of-array) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1486-xor-operation-in-an-array) |
+| [1720-decode-xored-array](https://github.com/grishma0222/Leetcode-DSA-Java/tree/master/1720-decode-xored-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
